@@ -1,0 +1,13 @@
+{
+  "name": "tagbook",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Inventory, profit and tax tracking for a clothing resale business. Data stays on the phone.",
+  "scripts": {
+    "test": "node --test \"tests/*.test.js\"",
+    "serve": "node -e \"require('./tests/server').start().then(s => console.log('Tagbook running at ' + s.url))\""
+  },
+  "devDependencies": {
+    "playwright": "1.63.0"
+  }
+}
